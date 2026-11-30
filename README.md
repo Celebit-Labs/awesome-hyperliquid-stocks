@@ -89,6 +89,7 @@ Apps that let you trade HIP-3 markets from your own wallet. Market lists and acc
 - [Farao](https://getfarao.com) - Social copy trading app with stock, index, commodity and pre-IPO perps settled on Hyperliquid. iOS, Android.
 - [fomo](https://fomo.family/perpetual-futures) - Social trading app with Hyperliquid and trade.xyz stock, index and pre-IPO perps. Not available in the US. Web, iOS, Android.
 - [Hyperdash](https://hyperdash.com) - Trading platform covering Hyperliquid equity, commodity, FX and crypto markets. Web.
+- [Kopicat](https://kopi.cat/hip-3/) - Non-custodial Hyperliquid app with HIP-3 equity and commodity perps, unified margin and copy trading. Web.
 - [Lit](https://www.lit.trade) - Trading terminal that aggregates HIP-3 equity and commodity markets. Web.
 - [MetaMask](https://metamask.com/perps) - Wallet with Hyperliquid-powered perps on US stocks, the S&P 500 and pre-IPO names. iOS, Android, extension.
 - [Phantom](https://phantom.com/perpetual-futures) - Multichain wallet whose Hyperliquid-powered perps include equity markets. iOS, Android, extension.
