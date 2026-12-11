@@ -93,7 +93,7 @@ Apps that let you trade HIP-3 markets from your own wallet. Market lists and acc
 - [Lit](https://www.lit.trade) - Trading terminal that aggregates HIP-3 equity and commodity markets. Web.
 - [MetaMask](https://metamask.com/perps) - Wallet with Hyperliquid-powered perps on US stocks, the S&P 500 and pre-IPO names. iOS, Android, extension.
 - [Phantom](https://phantom.com/perpetual-futures) - Multichain wallet whose Hyperliquid-powered perps include equity markets. iOS, Android, extension.
-- [Vesper by SypherScore](https://sypherscore.com/vesper/guide/exite) - Non-custodial browser market-making bot for Hyperliquid HIP-3 pre-IPO and equity perps. Web.
+- [Vesper by SypherScore](https://sypherscore.com/vesper/guide/exite) - Non-custodial browser market-making bot for Hyperliquid HIP-3 pre-IPO and equity perps.
 
 ## Market data and trackers
 
