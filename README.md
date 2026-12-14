@@ -108,6 +108,7 @@ Apps that let you trade HIP-3 markets from your own wallet. Market lists and acc
 - [Hypr Markets HIP-3 markets](https://app.hypr.markets/markets) - Funding history, leverage, fees and 30-day stats for each busy HIP-3 perp.
 - [HypurrScan HIP-3](https://hypurrscan.io/hip3) - Explorer page of HIP-3 dexs and their markets.
 - [The Block Data](https://www.theblock.co/data/hyperliquid) - Charts including daily HIP-3 open interest by dex.
+- [Trade.xyz Historical Data (Hydromancer)](https://hydromancer.xyz/trade-xyz-historical-data) - Historical fills, funding, open interest and order book snapshots for Trade.xyz stock and index perps.
 
 ## Guides
 
