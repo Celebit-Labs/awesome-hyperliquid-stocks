@@ -82,6 +82,7 @@ Apps that let you trade HIP-3 markets from your own wallet. Market lists and acc
 
 - [Perpex](https://perpex.co) - Self-custodial Hyperliquid app with stock, index, commodity and pre-IPO markets, market pages, wallet analysis and copy trading. Web, iOS, Android.
 - [Based](https://based.one) - Self-custody app with US and Asian stock perps next to crypto perps. Web, iOS, Android.
+- [Bitpont](https://www.bitpont.com/perps/hyperliquid/) - Web app for trading Hyperliquid HIP-3 stock perpetuals with venue-specific order books and margin.
 - [Coinbase Wallet](https://wallet.coinbase.com) - Coinbase's self-custody wallet with Hyperliquid perps on stocks and commodities. iOS, Android.
 - [Dexari](https://dexari.com) - Mobile wallet with stock, commodity, FX and index perps on Hyperliquid. iOS, Android.
 - [Dexly](https://dexly.trade) - Hyperliquid terminal with US stock, gold and index perps. Web, iOS, Android.
