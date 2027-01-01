@@ -113,6 +113,7 @@ Apps that let you trade HIP-3 markets from your own wallet. Market lists and acc
 - [Squelch](https://squelchalerts.com/stocks) - Telegram alerts for unusual price moves, highs, lows and volume in Hyperliquid stock perps.
 - [The Block Data](https://www.theblock.co/data/hyperliquid) - Charts including daily HIP-3 open interest by dex.
 - [TrueHold](https://www.truehold.xyz/portfolio) - Portfolio tracker showing HIP-3 positions from a Hyperliquid address next to other wallets and venues.
+- [VSA Scanner](https://chartwhisperer.ca/scanner) - Paid volume spread analysis scanner for Hyperliquid stock, index, commodity and coin perps.
 
 ## Guides
 
